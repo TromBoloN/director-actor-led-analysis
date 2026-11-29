@@ -1,0 +1,6 @@
+Python 3.12.2 (Windows-11-10.0.26200-SP0)
+networkx 3.7
+pandas 2.3.3
+scipy 1.16.3
+matplotlib 3.10.7
+input sha256 addcc5390a8ebca83ff24f8b8de9341ca21ed8572931fd0a055b7c212d21e142

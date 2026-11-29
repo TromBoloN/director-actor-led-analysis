@@ -1,6 +1,6 @@
 # Director–Lead Actor Collaboration Network
 
-Analysis code for the article "Director–Lead Actor Collaboration Network Analysis Using Graph Theory and Centrality Measures" (Mulawarman University).
+Analysis code for the article "Director–Lead Actor Collaboration Network Analysis Using Graph Theory and Centrality Measures".
 
 ## Data
 

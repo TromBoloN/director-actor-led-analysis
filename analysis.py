@@ -116,7 +116,9 @@ def section(title, G, cleaning, md, exact=False):
 def figure1(G, path):
     rows = top(G, {}, "A", 10)
     fig, ax = plt.subplots(figsize=(6, 3.5))
-    ax.barh([r[0] for r in rows][::-1], [r[1] for r in rows][::-1], color="#4c72b0")
+    bars = ax.barh([r[0] for r in rows][::-1], [r[1] for r in rows][::-1], color="#4c72b0")
+    ax.bar_label(bars, padding=3)
+    ax.set_xlim(0, rows[0][1] * 1.1)  
     ax.set_xlabel("Degree (distinct directors)")
     ax.set_title("Top 10 lead actors ranked by degree")
     fig.tight_layout()
